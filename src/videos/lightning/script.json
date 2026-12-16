@@ -1,0 +1,80 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "duration": 67.1,
+ "lines": [
+  {
+   "text": "[rod] He nailed an iron rod to the top of his barn,",
+   "at": 0.0
+  },
+  {
+   "text": "[insult] and the priest called it an insult to God.",
+   "at": 2.39
+  },
+  {
+   "text": "[bells] You see, when a storm rolls in, his town rings the church bells,",
+   "at": 4.66
+  },
+  {
+   "text": "[ringing] because everybody knows the ringing scares lightning away.",
+   "at": 8.2
+  },
+  {
+   "text": "[anatomy] But his barn just has one iron rod on the roof and one wire down the wall, buried in the dirt.",
+   "at": 10.85
+  },
+  {
+   "text": "[mock] The priest marches over. \"You think a stick beats a church bell?\" And the whole town laughs.",
+   "at": 15.61
+  },
+  {
+   "text": "[storm1] First storm. The bells ring. Lightning hits the tower, slides down the wet bell rope,",
+   "at": 20.52
+  },
+  {
+   "text": "[louder] and throws the bell-ringer flat on his back. The priest yells, \"Ring louder!\"",
+   "at": 25.21
+  },
+  {
+   "text": "[storm2] Second storm. The steeple catches fire. His barn doesn't even get warm.",
+   "at": 29.31
+  },
+  {
+   "text": "[laugh2] And the town laughs even harder, because the church has a plan.",
+   "at": 33.21
+  },
+  {
+   "text": "[powder] Its stone basement is the safest spot in the city, so they fill it with gunpowder. Ninety tons.",
+   "at": 36.46
+  },
+  {
+   "text": "[storm3] Third storm. And a sixth of the city is gone.",
+   "at": 41.64
+  },
+  {
+   "text": "[standing] When the smoke clears, the only roof still standing on that street is a barn with a stick on it.",
+   "at": 44.35
+  },
+  {
+   "text": "[lazy] You see, lightning is lazy. It takes the easiest path to the ground.",
+   "at": 48.94
+  },
+  {
+   "text": "[rope] A wet bell rope is a perfect slide, straight through whoever's holding it.",
+   "at": 52.59
+  },
+  {
+   "text": "[rodslide] His rod is an even better slide: down the wire, into the dirt, past everything.",
+   "at": 56.26
+  },
+  {
+   "text": "[gutter] It's a gutter for lightning.",
+   "at": 60.66
+  },
+  {
+   "text": "[priest] And the priest? He came back the next morning, asking for a [church] rod. For the church.",
+   "at": 62.01
+  }
+ ]
+}
